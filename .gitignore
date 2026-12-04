@@ -1,0 +1,38 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets
+.env
+.env.local
+secrets/
+
+# Data and models: regenerate from code, never commit (keep folder placeholders)
+data/**
+!data/**/
+!data/**/.gitkeep
+models/**
+!models/.gitkeep
+
+# Notebooks: commit the .py pair and the stripped .ipynb; never checkpoints
+.ipynb_checkpoints/
+
+# Scratch scripts from exploration
+scripts/scratch_*.py
+
+# Claude Code: personal settings and hook state stay local
+.claude/settings.local.json
+.claude/.last_green
+CLAUDE.local.md
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
