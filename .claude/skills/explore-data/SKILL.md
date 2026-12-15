@@ -8,12 +8,15 @@ Never read the raw file. Work from summaries:
 2. If you need more, write a throwaway script in `scripts/scratch_*.py` (gitignored) that prints
    only aggregates: value counts of categoricals, gaps in a time index, duplicates on the key,
    outliers by IQR. Keep each print under ~30 lines.
-3. For time series, always check: timezone (UTC vs Europe/London), clock-change days (46/50
+3. Look at the data, not just its statistics ("become one with the data", Karpathy): save 3-4
+   plots to `reports/figures/eda_*.png` (a typical week, a full year, the worst gaps, the
+   distribution) and Read each image. Note anything odd: spikes, flat lines, step changes.
+4. For time series, always check: timezone (UTC vs Europe/London), clock-change days (46/50
    half-hour settlement periods), missing periods, duplicated timestamps, unit (MW vs MWh).
-4. Append a section to `docs/DATA.md`:
+5. Append a section to `docs/DATA.md`:
    - source + licence + how to re-download (the script that fetches it)
    - grain, time range, row count
    - column table: name, dtype, unit, meaning, null %
    - quality issues found and how they're handled (and where in `src/`)
-5. If cleaning is needed, put it in `src/<package>/` with a test on a tiny inline fixture,
+6. If cleaning is needed, put it in `src/<package>/` with a test on a tiny inline fixture,
    not in a notebook.
