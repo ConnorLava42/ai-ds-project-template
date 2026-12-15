@@ -20,5 +20,7 @@ A recruiter spends about a minute on a repo. Optimise that minute.
    held-out data, known failure modes (e.g. clock-change days, extreme weather), limitations.
 4. **Reproducibility check**: in a fresh clone or worktree, follow the README's reproduce steps
    exactly; fix anything that breaks. `uv run poe check` must pass.
-5. **Hygiene**: no secrets, no data files, notebook outputs stripped, no dead code or TODOs left
+5. **Plain writing**: run every paragraph you wrote for humans (README, model card, PR) through
+   `plain-writing.md` in this folder. Numbers beat adjectives.
+6. **Hygiene**: no secrets, no data files, notebook outputs stripped, no dead code or TODOs left
    in `src/`, repo description and topics suggested for GitHub (`uk-energy`, `forecasting`, ...).

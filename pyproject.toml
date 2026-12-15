@@ -44,6 +44,7 @@ lint = { shell = "ruff format --check . && ruff check .", help = "Lint without c
 test = { cmd = "pytest -q", help = "Run tests" }
 check = { sequence = ["lint", "test"], help = "Everything CI runs" }
 profile = { cmd = "python scripts/profile_data.py", help = "Token-cheap summary of a data file: poe profile data/raw/x.csv" }
+evaluate = { cmd = "python scripts/evaluate.py", help = "Score experiments/candidate.py vs baseline (--demo for synthetic data)" }
 sync-nb = { cmd = "jupytext --sync notebooks/*.py", help = "Pair .py notebooks with .ipynb" }
 
 [tool.ruff]

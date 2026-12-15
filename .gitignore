@@ -36,3 +36,8 @@ CLAUDE.local.md
 Thumbs.db
 .vscode/
 .idea/
+
+# Hillclimb runs: per-checkout state, not shared
+.claude/frozen-paths
+experiments/results.tsv
+experiments/run.log
