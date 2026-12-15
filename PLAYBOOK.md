@@ -158,8 +158,8 @@ not from shorter prompts.
 
 1. **`/clear` between unrelated tasks.** The `handoff` skill + SessionStart hook make it painless.
 2. **Never let raw data or notebook JSON into context.** Enforced by the read guard; use
-   `poe profile` and small scripts that print aggregates. Hillclimb greps `run.log` rather than
-   reading it.
+   `poe profile` and small scripts that print aggregates. The hillclimb judge keeps the
+   candidate's output in `run.log` and prints only a short result block.
 3. **Keep always-loaded text short.** User-invoked skills (the `/` ones in section 3) cost nothing
    until run; model-invoked ones cost one description line; path rules load only for their paths.
 4. **Shared vocabulary.** `docs/GLOSSARY.md` gives one name per thing, so prompts and answers get
